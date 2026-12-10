@@ -9,5 +9,37 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261210-044404-F544-PrefixReversalTripleCount",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let $S_n$ be the symmetric group on $\\{1,\\ldots,n\\}$. For $2\\le \\ell\\le n$, let $r_\\ell$ reverse the first $\\ell$ positions and fix the remaining positions. Define\n$$\nf(n)=\\#\\{(m,k):2\\le k<m<n,\\ \\langle r_n,r_m,r_k\\rangle=S_n\\}.\n$$\nConjecture 1 asserts that for each $q\\in\\{0,1,2,3\\}$ there exist a real $C\\ge 0$ and a natural number $N$ such that for every natural number $n\\ge N$ with $n\\equiv q\\pmod 4$,\n$$\n|f(n)-c_q n^2|\\le Cn,\\qquad\n(c_0,c_1,c_2,c_3)=\\left(\\frac{1}{13},\\frac{1}{9},\\frac{1}{10},\\frac{1}{7}\\right).\n$$",
+          "title": "Asymptotic count of generating triples of prefix reversals (Conjecture 1)",
+          "value": "The conjecture predicts a limiting fraction of $2c_q$ for the pairs that generate $S_n$ together with the full reversal in residue class $q$. The proposed linear error in the count gives an $O(1/n)$ bound on the error in that fraction."
+        },
+        "zh": {
+          "statement": "设 $S_n$ 是集合 $\\{1,\\ldots,n\\}$ 上的对称群。对 $2\\le \\ell\\le n$，用 $r_\\ell$ 表示反转前 $\\ell$ 个位置并固定其余位置的置换。定义\n$$\nf(n)=\\#\\{(m,k):2\\le k<m<n,\\ \\langle r_n,r_m,r_k\\rangle=S_n\\}.\n$$\n猜想 1 断言，对每个 $q\\in\\{0,1,2,3\\}$，存在实数 $C\\ge 0$ 和自然数 $N$，使得所有满足 $n\\ge N$ 且 $n\\equiv q\\pmod 4$ 的自然数 $n$ 都有\n$$\n|f(n)-c_q n^2|\\le Cn,\\qquad\n(c_0,c_1,c_2,c_3)=\\left(\\frac{1}{13},\\frac{1}{9},\\frac{1}{10},\\frac{1}{7}\\right).\n$$",
+          "title": "生成对称群的前缀反转三元组渐近计数（猜想 1）",
+          "value": "猜想预言，在同余类 $q$ 中，能与全长反转一起生成 $S_n$ 的前缀反转对占比趋于 $2c_q$。计数式中的线性误差给出占比误差的 $O(1/n)$ 上界。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Saúl A. Blanco",
+          "Mikhail P. Golubyatnikov",
+          "Elena V. Konstantinova",
+          "Natalia V. Maslova",
+          "Luka A. Nikiforov"
+        ],
+        "locator": "arXiv:2511.16959v3, §4.1, p. 17, Conjecture 1. The prefix reversal is defined in §1, p. 2, equation (1).",
+        "path": "README.md",
+        "prior_credit": "Blanco, Golubyatnikov, Konstantinova, Maslova, and Nikiforov proposed the four asymptotic formulas. The cited TrureTuring theorem refutes the full conjecture by ruling out the coefficient $1/13$ with a linear error bound along multiples of $4$.",
+        "revision": "8743b6f718bc30e50721b476f11194caf3344855",
+        "sha256": "e1b591bb9c54e1642f53200db9ec23770622a95771d3d5d1db7fc6186756c748"
+      },
+      "state": "preparing",
+      "target_digest": "b7375c82825061aeddc941c6717ed41f7bf10513b7221b77dbed314971c6ab95"
+    }
+  }
 }
